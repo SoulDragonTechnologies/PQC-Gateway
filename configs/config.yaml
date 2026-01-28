@@ -1,0 +1,11 @@
+proxy:
+  listen_addr: ":8080"
+  target_addr: "localhost:8081"
+
+crypto:
+  classical: "X25519"
+  quantum: "ML-KEM-768"
+  kdf: "HKDF-SHA256"
+
+logging:
+  level: "info"
